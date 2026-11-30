@@ -135,7 +135,7 @@
   "tags": "shorts,seed phrase,crypto wallet,crypto safety,self custody,pixel art,geopolcoins",
   "video": "seed-phrase.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-11-26"
+  "posted": "2026-11-26"
  },
  {
   "id": "rug-types",
@@ -172,7 +172,7 @@
   "tags": "shorts,rug pull,honeypot,crypto scam,crypto safety,Solana,pixel art,geopolcoins",
   "video": "rug-types.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-11-28"
+  "posted": "2026-11-28"
  },
  {
   "id": "fomo",
@@ -319,7 +319,8 @@
   "description": "Bookmarks, two wallets, 2FA, reading before you sign, updates.",
   "tags": "shorts,crypto safety,2FA,crypto wallet,crypto tips,pixel art,geopolcoins",
   "video": "safe-habits.mp4",
-  "voice": "chatterbox:george"
+  "voice": "chatterbox:george",
+  "slot": "2026-12-07"
  },
  {
   "id": "pump-dump",
@@ -355,7 +356,8 @@
   "description": "The five steps of a pump and dump, so you can spot one early.",
   "tags": "shorts,pump and dump,crypto scam,meme coin,crypto safety,pixel art,geopolcoins",
   "video": "pump-dump.mp4",
-  "voice": "chatterbox:george"
+  "voice": "chatterbox:george",
+  "slot": "2026-12-09"
  },
  {
   "id": "check-token",
@@ -543,7 +545,7 @@
   "tags": "shorts,krypto,sicherheit,rug pull,krypto betrug,Solana,geopolcoins",
   "video": "redflags-5-de.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-11-25"
+  "posted": "2026-11-25"
  },
  {
   "id": "redflags-5-pt",
@@ -581,7 +583,7 @@
   "tags": "shorts,cripto,segurança,rug pull,golpe cripto,Solana,geopolcoins",
   "video": "redflags-5-pt.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-11-27"
+  "posted": "2026-11-27"
  },
  {
   "id": "redflags-5-id",
@@ -618,7 +620,8 @@
   "description": "Mint aktif, freeze aktif, pool tidak dikunci, sedikit dompet, janji 100x. Cek sebelum beli.\n\nCek token Solana apa saja gratis (tanpa dompet): https://geopolcoins.xyz",
   "tags": "shorts,kripto,keamanan,rug pull,penipuan kripto,Solana,geopolcoins",
   "video": "redflags-5-id.mp4",
-  "voice": "chatterbox:george"
+  "voice": "chatterbox:george",
+  "slot": "2026-12-08"
  },
  {
   "id": "seed-phrase-nl",
@@ -656,7 +659,7 @@
   "tags": "shorts,seed phrase,crypto wallet,crypto veiligheid,geopolcoins",
   "video": "seed-phrase-nl.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-11-29"
+  "posted": "2026-11-29"
  },
  {
   "id": "seed-phrase-fr",
@@ -807,7 +810,8 @@
   "description": "Como manter segura a frase de recuperação da sua carteira, em 26 segundos.\n\nConfira qualquer token Solana grátis (sem carteira): https://geopolcoins.xyz",
   "tags": "shorts,seed phrase,carteira cripto,segurança cripto,geopolcoins",
   "video": "seed-phrase-pt.mp4",
-  "voice": "chatterbox:george"
+  "voice": "chatterbox:george",
+  "slot": "2026-12-06"
  },
  {
   "id": "seed-phrase-id",

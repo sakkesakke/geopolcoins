@@ -28,5 +28,15 @@
   "vol": 10,
   "pump": 5,
   "crash": 0
+ },
+ {
+  "week": "2026-W49",
+  "pools": 20,
+  "any": 0,
+  "thin": 0,
+  "nosell": 0,
+  "vol": 5,
+  "pump": 0,
+  "crash": 5
  }
 ]

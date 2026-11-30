@@ -1,6 +1,6 @@
 {
- "week": "2026-W48",
- "made": "2026-11-23T01:06+00:00",
+ "week": "2026-W49",
+ "made": "2026-11-30T02:10+00:00",
  "posts": [
   {
    "day": "Monday",
@@ -12,13 +12,13 @@
    "day": "Wednesday",
    "label": "Red Flag Report",
    "image": "social/report.png",
-   "text": "🚩 Red Flag Report: we checked 20 trending Solana pools this week.\n\n5% had a serious red flag.\n5% thin liquidity · 0% buys with zero sells · 5% pumped 300%+ in a day\n\nFacts, not signals. NFA.\nhttps://geopolcoins.xyz/report.html"
+   "text": "🚩 Red Flag Report: we checked 20 trending Solana pools this week.\n\n0% had a serious red flag.\n0% thin liquidity · 0% buys with zero sells · 0% pumped 300%+ in a day\n\nFacts, not signals. NFA.\nhttps://geopolcoins.xyz/report.html"
   },
   {
    "day": "Friday",
    "label": "Tip of the week",
    "image": "social/tip.png",
-   "text": "💡 Human Override: a free kill switch for AI\n\nHuman Override is a free tool that blocks ChatGPT, Gemini, Claude, Copilot and 150+ other AI services. It runs in your browser, on Android, on…\n\nhttps://geopolcoins.xyz/blog-human-override-free-ai-kill-switch.html"
+   "text": "💡 How to turn off Copilot, Recall and Gemini on Windows (free)\n\nRun the free Human Override for Windows and type 3: it switches off Copilot, Recall, Click to Do, the AI in Paint, the Copilot sidebar in Edge and…\n\nhttps://geopolcoins.xyz/blog-turn-off-copilot-recall-gemini-windows.html"
   }
  ]
 }

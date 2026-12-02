@@ -1,0 +1,14 @@
+[
+ {
+  "month": "2026-11",
+  "pools": 220,
+  "any": 10,
+  "thin": 10,
+  "nosell": 0,
+  "vol": 25,
+  "pump": 13,
+  "crash": 25,
+  "top": "Bot-like volume",
+  "top_pct": 25
+ }
+]

@@ -209,7 +209,7 @@
   "tags": "shorts,FOMO,crypto,crypto safety,trading psychology,pixel art,geopolcoins",
   "video": "fomo.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-11-30"
+  "posted": "2026-11-30"
  },
  {
   "id": "fake-airdrops",
@@ -393,7 +393,8 @@
   "description": "Mint and freeze authority, holders, liquidity, age and volume.",
   "tags": "shorts,Solana,token checker,crypto safety,rug pull,DYOR,pixel art,geopolcoins",
   "video": "check-token.mp4",
-  "voice": "chatterbox:george"
+  "voice": "chatterbox:george",
+  "slot": "2026-12-11"
  },
  {
   "id": "redflags-5-nl",
@@ -697,7 +698,7 @@
   "tags": "shorts,seed phrase,wallet crypto,sécurité crypto,geopolcoins",
   "video": "seed-phrase-fr.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-12-01"
+  "posted": "2026-12-01"
  },
  {
   "id": "seed-phrase-es",
@@ -848,7 +849,8 @@
   "description": "Cara menjaga frasa pemulihan dompetmu tetap aman, dalam 26 detik.\n\nCek token Solana apa saja gratis (tanpa dompet): https://geopolcoins.xyz",
   "tags": "shorts,seed phrase,dompet kripto,keamanan kripto,geopolcoins",
   "video": "seed-phrase-id.mp4",
-  "voice": "chatterbox:george"
+  "voice": "chatterbox:george",
+  "slot": "2026-12-10"
  },
  {
   "id": "quiz-scam-or-not-1",
@@ -981,5 +983,48 @@
   "video": "quiz-arnaque-ou-pas-1.mp4",
   "voice": "chatterbox:george",
   "posted": "2026-11-22"
+ },
+ {
+  "id": "quiz-estafa-o-no-1",
+  "lang": "es",
+  "kind": "quiz",
+  "hook": [
+   "¿ESTAFA O NO?",
+   "¡ADIVINA PRIMERO!"
+  ],
+  "hook_line": "¿Estafa o no? ¡Adivina antes de que te lo diga!",
+  "items": [
+   [
+    "Soporte: tu wallet está bloqueada. Verifícala aquí con tu frase semilla.",
+    "¡Estafa! El soporte real nunca pide tu frase semilla.",
+    "scam"
+   ],
+   [
+    "¡Has ganado 3.000 USDT! Paga una pequeña comisión para recibirlos.",
+    "¡Estafa! Si tienes que pagar por un premio, no hay premio.",
+    "scam"
+   ],
+   [
+    "Tu exchange te pide activar la verificación en dos pasos.",
+    "¡Seguro! Dos pasos hacen tu cuenta mucho más difícil de robar.",
+    "safe"
+   ],
+   [
+    "Un desconocido te escribe: invierte conmigo, ganancias garantizadas cada día.",
+    "¡Estafa! Nadie puede garantizar ganancias. Bloquea y sigue.",
+    "scam"
+   ],
+   [
+    "Escribes tú mismo la dirección oficial de tu exchange en el navegador.",
+    "¡Seguro! Escribir la dirección tú mismo evita enlaces falsos.",
+    "safe"
+   ]
+  ],
+  "end_line": "¿Cuántas acertaste? ¡Dímelo abajo!",
+  "title": "¿Estafa o no? Ponte a prueba en 30 segundos #Shorts",
+  "description": "¿Estafa o no? Adivina antes de la respuesta. Seguridad cripto en 30 segundos.",
+  "tags": "estafa cripto,estafa o no,seguridad cripto,frase semilla,quiz,shorts,geopolcoins",
+  "slot": "2026-12-12",
+  "video": "quiz-estafa-o-no-1.mp4"
  }
 ]

@@ -1,4 +1,4 @@
-# Handoff (short) — state 22 Nov 2026
+# Handoff (short) — state 4 Dec 2026
 
 Loaded automatically through `CLAUDE.md`. Rules, owner and git/SQL workflow: `maiga-ops` skill.
 Read other files only when the task needs them. Update this file after every larger task (keep it under ~50 lines).
@@ -123,6 +123,11 @@ sites on click, CSP widened on that page only) and /bypass-tricks/, 8 languages.
 18 Nov: checked with GoogleChrome/modern-web-guidance (CLI `npx modern-web-guidance@1.0.0 legacy-scan dist` = 0; `search`/`retrieve` for guides). mindveto#12: <pre><code> region, Speculation Rules prerender (moderate, no downloads), @view-transition, font-size-adjust.
 18 Nov blog (mindveto#13): /blog/ + 2 articles x 8 langs (charai = "Is Character.AI safe for kids?", aiact = "AI Act Article 4 for schools"); Page.article = byline + sources + Article schema. Next: 1 article/week (answer-first, sources, FAQ; check facts on the day); check Search Console > Prestaties after ~4 weeks.
 22 Nov (mindveto#19): A1 DONE = `gdpr` /blog/chatgpt-customer-data-gdpr/ (8 langs; OpenAI data controls/DPA, Dutch DPA 72 h + chatbot leaks, 5-step plan → paste guard).
+4 Dec (mindveto#38, SEO; Search Console 21 Nov: 212 impressions, 7 clicks in 90 days, no cannibalization): `exam` retargeted on "block AI during
+exams and online tests" (online tests/Chromebooks/school PCs section, 5 FAQs, link from /schools/); `policy` /ai-policy-template/ got an in-browser
+generator (`src/scripts/policy.js` + `src/i18n/policygen.ts`, textContent only, CSP connect-src 'none' → Lighthouse SEO 92 like /link-check/);
+new guide `aibutton` /remove-ai-button/ (Opera AI, Edge Copilot button, Chrome Gemini/AI Mode; sources checked 4 Dec; re-check menu names ~every 3 months).
+RE-CHECK Search Console mid-December 2026; no redirects of 0-click pages before mid-February 2027.
 Statistics page `stats` = /ai-statistics/ (nl/ai-statistieken, fr/statistiques-ia, es/estadisticas-ia, de/ki-statistiken, pt/estatisticas-ia, it/statistiche-ia, ar/ai-statistics):
 24 figures (Pew x3, Common Sense, Eurostat x2, HEPI, Thorn, PLOS ONE, IWF, Melbourne/KPMG, IBM, Garante), anchors #s1-#s24, how-to-cite, Article schema; linked from
 /blog/, footer, parents/schools/offices hub cards, llms.txt (incl. the 24 figures). Content `src/i18n/linkable/`, sources + date in `sources.ts`.

@@ -246,7 +246,7 @@
   "tags": "shorts,airdrop scam,crypto scam,wallet drainer,crypto safety,pixel art,geopolcoins",
   "video": "fake-airdrops.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-12-02"
+  "posted": "2026-12-02"
  },
  {
   "id": "words-1",
@@ -283,7 +283,7 @@
   "tags": "shorts,crypto for beginners,crypto words,learn crypto,blockchain,pixel art,geopolcoins",
   "video": "words-1.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-12-04"
+  "posted": "2026-12-04"
  },
  {
   "id": "safe-habits",
@@ -736,7 +736,7 @@
   "tags": "shorts,seed phrase,wallet cripto,seguridad cripto,geopolcoins",
   "video": "seed-phrase-es.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-12-03"
+  "posted": "2026-12-03"
  },
  {
   "id": "seed-phrase-de",
@@ -774,7 +774,7 @@
   "tags": "shorts,seed phrase,krypto wallet,krypto sicherheit,geopolcoins",
   "video": "seed-phrase-de.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-12-05"
+  "posted": "2026-12-05"
  },
  {
   "id": "seed-phrase-pt",
@@ -812,7 +812,7 @@
   "tags": "shorts,seed phrase,carteira cripto,segurança cripto,geopolcoins",
   "video": "seed-phrase-pt.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-12-06"
+  "posted": "2026-12-06"
  },
  {
   "id": "seed-phrase-id",
@@ -1026,5 +1026,165 @@
   "tags": "estafa cripto,estafa o no,seguridad cripto,frase semilla,quiz,shorts,geopolcoins",
   "slot": "2026-12-12",
   "video": "quiz-estafa-o-no-1.mp4"
+ },
+ {
+  "id": "fake-support-nl",
+  "lang": "nl",
+  "hook": [
+   "NEP-HELPDESK",
+   "5 TRUCS"
+  ],
+  "hook_line": "Zo herken je een nep-helpdesk in crypto.",
+  "items": [
+   [
+    "ZE BELLEN JOU",
+    "Echte support belt of DM't je nooit zomaar."
+   ],
+   [
+    "SEED PHRASE",
+    "Wie om je herstelzin vraagt, is een oplichter."
+   ],
+   [
+    "HAAST HAAST",
+    "Je account wordt zogezegd vandaag geblokkeerd? Neem je tijd."
+   ],
+   [
+    "SCHERM DELEN",
+    "Deel nooit je scherm of installeer geen app op vraag."
+   ],
+   [
+    "RAAR ADRES",
+    "Typ zelf het adres van de officiele site."
+   ]
+  ],
+  "end_line": "Twijfel? Stop en check het zelf.",
+  "title": "5 trucs van nep-helpdesks in crypto #Shorts",
+  "description": "Ze bellen jou, vragen je herstelzin, zetten druk, willen je scherm zien of sturen een raar adres. Zo herken je een nep-helpdesk.",
+  "tags": "crypto oplichting,nep helpdesk,crypto veiligheid,seed phrase,phishing,shorts,geopolcoins",
+  "video": "fake-support-nl.mp4",
+  "slot": "2026-12-13"
+ },
+ {
+  "id": "quiz-scam-or-not-2",
+  "lang": "en",
+  "kind": "quiz",
+  "hook": [
+   "SCAM OR NOT?",
+   "ROUND 2"
+  ],
+  "hook_line": "Scam or not? Round two. Guess before I tell you!",
+  "items": [
+   [
+    "Your wallet app shows an update in the official app store.",
+    "Safe! Updates from the official store keep your app patched.",
+    "safe"
+   ],
+   [
+    "A free NFT appeared in your wallet. Visit the site to claim more!",
+    "Scam! Random free tokens with links are bait. Do not click.",
+    "scam"
+   ],
+   [
+    "A famous person is giving away crypto live! Send 1 coin, get 2 back.",
+    "Scam! Nobody doubles your coins. That is a fake giveaway.",
+    "scam"
+   ],
+   [
+    "A wallet pop-up asks you to approve unlimited spending on a site you just found.",
+    "Scam! Unlimited approval lets a site take your tokens. Reject it.",
+    "scam"
+   ],
+   [
+    "You write your seed phrase on paper and keep it at home, offline.",
+    "Safe! Offline paper is a good way to keep your seed phrase.",
+    "safe"
+   ]
+  ],
+  "end_line": "How many did you get right? Tell me below!",
+  "title": "Scam or not? Round 2: test yourself #Shorts",
+  "description": "Scam or not? Round 2. Guess before the answer. Crypto safety in 30 seconds.",
+  "tags": "crypto scam,scam or not,crypto safety,quiz,fake giveaway,shorts,geopolcoins",
+  "video": "quiz-scam-or-not-2.mp4",
+  "slot": "2026-12-14"
+ },
+ {
+  "id": "fake-sites-fr",
+  "lang": "fr",
+  "hook": [
+   "FAUX SITE",
+   "5 SIGNES"
+  ],
+  "hook_line": "Cinq signes qu'un site crypto est un faux.",
+  "items": [
+   [
+    "ADRESSE BIZARRE",
+    "Une lettre en trop ou en moins dans l'adresse ? Danger."
+   ],
+   [
+    "PUB EN HAUT",
+    "Le premier résultat sponsorisé peut être un piège."
+   ],
+   [
+    "SEED DEMANDEE",
+    "Un site qui demande ta seed phrase est une arnaque."
+   ],
+   [
+    "CHRONO URGENT",
+    "Un compte à rebours te pousse à agir sans réfléchir."
+   ],
+   [
+    "TROP BEAU",
+    "Des gains garantis ? Ça n'existe pas."
+   ]
+  ],
+  "end_line": "Utilise tes favoris, pas les liens reçus !",
+  "title": "Faux site crypto : 5 signes qui ne trompent pas #Shorts",
+  "description": "Adresse bizarre, pub sponsorisée, seed phrase demandée, compte à rebours, gains garantis : 5 signes d'un faux site crypto.",
+  "tags": "arnaque crypto,faux site,phishing,sécurité crypto,seed phrase,shorts,geopolcoins",
+  "video": "fake-sites-fr.mp4",
+  "slot": "2026-12-15"
+ },
+ {
+  "id": "quiz-betrug-oder-nicht-1",
+  "lang": "de",
+  "kind": "quiz",
+  "hook": [
+   "BETRUG ODER NICHT?",
+   "RATE ZUERST!"
+  ],
+  "hook_line": "Betrug oder nicht? Rate, bevor ich es dir sage!",
+  "items": [
+   [
+    "Support: Dein Wallet ist gesperrt. Gib hier deine Seed Phrase ein.",
+    "Betrug! Echter Support fragt nie nach deiner Seed Phrase.",
+    "scam"
+   ],
+   [
+    "Deine Börse bittet dich, die Zwei-Faktor-Anmeldung einzuschalten.",
+    "Sicher! Zwei Faktoren machen dein Konto viel schwerer zu knacken.",
+    "safe"
+   ],
+   [
+    "Neue Online-Freundin zeigt dir eine Trading-App mit riesigen Gewinnen.",
+    "Betrug! Das ist eine typische Liebes- und Investmentfalle.",
+    "scam"
+   ],
+   [
+    "Du hast 5.000 USDT gewonnen! Zahle nur eine kleine Gebühr.",
+    "Betrug! Wer für einen Gewinn zahlen muss, gewinnt nichts.",
+    "scam"
+   ],
+   [
+    "Du öffnest deine Börse über ein eigenes Lesezeichen.",
+    "Sicher! Lesezeichen schützen dich vor gefälschten Links.",
+    "safe"
+   ]
+  ],
+  "end_line": "Wie viele hattest du richtig? Schreib es unten!",
+  "title": "Betrug oder nicht? Teste dich in 30 Sekunden #Shorts",
+  "description": "Betrug oder nicht? Rate vor der Antwort. Krypto-Sicherheit in 30 Sekunden.",
+  "tags": "krypto betrug,betrug oder nicht,krypto sicherheit,seed phrase,quiz,shorts,geopolcoins",
+  "video": "quiz-betrug-oder-nicht-1.mp4",
+  "slot": "2026-12-16"
  }
 ]

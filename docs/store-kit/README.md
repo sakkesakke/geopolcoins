@@ -1,4 +1,37 @@
-# Mindveto — store kit (extension 1.2.0)
+# Mindveto — store kit
+
+## Chrome Web Store: state 2 Dec 2026
+- Item ID `bonhflefahkoflmldfkgpkkaolgnapja`, public page https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja
+  (owner account sakkemotovid@, $5 paid 25 Nov). Version 1.8.1 (no Ko-fi/geopolcoins links). Status "Publié" on 2 Dec.
+- First review was REJECTED: "Spam dans les mots clés" (Yellow Argon, keyword stuffing) for a description line listing many
+  AI brand names (ChatGPT, Gemini, Claude, Copilot, Perplexity, DeepSeek, Grok, ...). Fix: description WITHOUT brand names.
+  Never list third-party AI brands in Chrome store texts, screenshots or promo images.
+- Description in use (EN):
+
+```
+Mindveto is a simple switch that turns AI off in your browser. It is made for parents, schools and offices.
+
+What it does
+• One switch blocks more than 150 AI chat, writing, image and homework services, from a public list that updates daily.
+• PIN lock, so nobody else can switch it off or change the lists.
+• Schedule, for example school days only, or every night with one button.
+• Paste guard: on AI websites, a warning before you paste private data such as a bank number, an ID number or text marked "confidential".
+• Approved AI: allow only the tools your school or company has chosen. Everything else stays blocked.
+• Exam button for teachers: switch AI off for a whole class during a test.
+• Tamper log: wrong PINs and switching off are noted on this device.
+• Optional family filter, off until you switch it on: adult, gambling and dating sites, and SafeSearch.
+
+Private by design
+No account, no tracking, no ads. Everything is checked on your device and pasted text is never stored or sent. Only if you join a class for exam mode, the class code is sent once a minute.
+
+Honest limits
+It works in this browser only. Someone with full control of the computer can remove it. Schools and companies can install it with browser policy.
+
+Free. https://mindveto.app/
+```
+- Network note for the privacy tab: the daily block list now comes from mindveto.app (not geopolcoins.xyz).
+
+## Older notes (extension 1.2.0 - 1.6.1)
 
 Upload file: `human-override/human-override-1.6.1.zip` (1.3.0 submitted to Firefox AMO 12 Nov, 1.6.0 on 13 Nov; 1.6.1 (17 Nov) only moves the list download to mindveto.app, submitted 17 Nov) (built by `python3 tools/build_ho_lists.py`).
 Pictures: `docs/store-kit/screenshots/` (1280×800 screenshots + 440×280 promo tile). Icon: `human-override/extension/icons/128.png`.
@@ -37,7 +70,7 @@ Help people keep AI services out of their browser: block AI websites and warn be
 - alarms: refresh the public block list once a day and switch the schedule on/off.
 - Host permission `<all_urls>`: needed so the blocking rules can redirect any AI address to the "blocked" page and also block AI copies served through translate.goog.
 - Content script (AI sites and AI pages such as bing.com/chat and github.com/copilot, all listed in the manifest): the paste guard checks pasted text on AI chat, search, writing and coding sites. The check runs locally; nothing is sent.
-- Network: daily block list from geopolcoins.xyz; optional exam mode asks zslzbfbqrtfpvgbjhssd.supabase.co (class code only).
+- Network: daily block list from mindveto.app (1.6.1+); optional exam mode asks zslzbfbqrtfpvgbjhssd.supabase.co (class code only).
 - Remote code: No. The daily block list is data (domain names), not code.
 
 ## Data usage answers

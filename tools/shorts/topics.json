@@ -320,7 +320,7 @@
   "tags": "shorts,crypto safety,2FA,crypto wallet,crypto tips,pixel art,geopolcoins",
   "video": "safe-habits.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-12-07"
+  "posted": "2026-12-07"
  },
  {
   "id": "pump-dump",
@@ -622,7 +622,7 @@
   "tags": "shorts,kripto,keamanan,rug pull,penipuan kripto,Solana,geopolcoins",
   "video": "redflags-5-id.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-12-08"
+  "posted": "2026-12-08"
  },
  {
   "id": "seed-phrase-nl",
@@ -1186,5 +1186,122 @@
   "tags": "krypto betrug,betrug oder nicht,krypto sicherheit,seed phrase,quiz,shorts,geopolcoins",
   "video": "quiz-betrug-oder-nicht-1.mp4",
   "slot": "2026-12-16"
+ },
+ {
+  "id": "fake-sites-pt",
+  "lang": "pt",
+  "hook": [
+   "SITE FALSO",
+   "5 SINAIS"
+  ],
+  "hook_line": "Cinco sinais de que um site cripto é falso.",
+  "items": [
+   [
+    "ENDERECO ESTRANHO",
+    "Uma letra a mais ou a menos no endereço? Perigo."
+   ],
+   [
+    "ANUNCIO NO TOPO",
+    "O primeiro resultado patrocinado pode ser uma armadilha."
+   ],
+   [
+    "PEDE A SEED",
+    "Um site que pede sua seed phrase é golpe."
+   ],
+   [
+    "CRONOMETRO",
+    "Uma contagem regressiva quer que você aja sem pensar."
+   ],
+   [
+    "BOM DEMAIS",
+    "Lucro garantido? Isso não existe."
+   ]
+  ],
+  "end_line": "Use seus favoritos, não links recebidos!",
+  "title": "Site cripto falso: 5 sinais para reconhecer #Shorts",
+  "description": "Endereço estranho, anúncio patrocinado, pedido de seed phrase, contagem regressiva e lucro garantido: 5 sinais de um site cripto falso.",
+  "tags": "golpe cripto,site falso,phishing,segurança cripto,seed phrase,shorts,geopolcoins",
+  "video": "fake-sites-pt.mp4",
+  "slot": "2026-12-17"
+ },
+ {
+  "id": "quiz-scam-of-niet-2",
+  "lang": "nl",
+  "kind": "quiz",
+  "hook": [
+   "SCAM OF NIET?",
+   "RONDE 2"
+  ],
+  "hook_line": "Scam of niet? Raad eerst, dan zeg ik het.",
+  "items": [
+   [
+    "Je bank mailt: klik hier om je crypto-rekening te ontgrendelen.",
+    "Scam! Een bank stuurt nooit zo'n link.",
+    "scam"
+   ],
+   [
+    "Je wallet-app vraagt je een update te installeren via de officiële app store.",
+    "Veilig! Updates uit de officiële store zijn de juiste weg.",
+    "safe"
+   ],
+   [
+    "Een influencer belooft je geld te verdubbelen als je crypto opstuurt.",
+    "Scam! Wie verdubbeling belooft, houdt jouw geld.",
+    "scam"
+   ],
+   [
+    "Een onbekende stuurt je gratis tokens. Koppel je wallet om ze te claimen.",
+    "Scam! Zo'n koppeling kan je wallet leegmaken.",
+    "scam"
+   ],
+   [
+    "Je schrijft je herstelzin op papier en bewaart die thuis.",
+    "Veilig! Offline op papier is veel beter dan een foto of een cloud.",
+    "safe"
+   ]
+  ],
+  "end_line": "Hoeveel had je juist? Zet het in de reacties!",
+  "title": "Scam of niet? Ronde 2: test jezelf #Shorts",
+  "description": "Scam of niet? Ronde 2. Raad voor het antwoord komt. Crypto-veiligheid in 30 seconden.",
+  "tags": "crypto oplichting,scam of niet,crypto veiligheid,herstelzin,quiz,shorts,geopolcoins",
+  "video": "quiz-scam-of-niet-2.mp4",
+  "slot": "2026-12-18"
+ },
+ {
+  "id": "fake-support-es",
+  "lang": "es",
+  "hook": [
+   "FALSO SOPORTE",
+   "5 TRUCOS"
+  ],
+  "hook_line": "Así reconoces un falso soporte en cripto.",
+  "items": [
+   [
+    "TE ESCRIBEN ELLOS",
+    "El soporte real nunca te llama ni te escribe por sorpresa."
+   ],
+   [
+    "SEED PHRASE",
+    "Quien te pide tu frase de recuperación es un estafador."
+   ],
+   [
+    "PRISA PRISA",
+    "¿Tu cuenta se bloquea hoy mismo? Tómate tu tiempo."
+   ],
+   [
+    "COMPARTIR PANTALLA",
+    "Nunca compartas tu pantalla ni instales una app porque te lo piden."
+   ],
+   [
+    "ENLACE RARO",
+    "Escribe tú mismo la dirección del sitio oficial."
+   ]
+  ],
+  "end_line": "¿Dudas? Para y compruébalo tú mismo.",
+  "title": "Falso soporte cripto: 5 trucos para detectarlo #Shorts",
+  "description": "Te escriben ellos, piden tu frase de recuperación, meten prisa, quieren ver tu pantalla o mandan un enlace raro. Así reconoces un falso soporte.",
+  "tags": "estafa cripto,falso soporte,seguridad cripto,seed phrase,phishing,shorts,geopolcoins",
+  "video": "fake-support-es.mp4",
+  "slot": "2026-12-19"
  }
 ]

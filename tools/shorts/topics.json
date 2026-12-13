@@ -357,7 +357,7 @@
   "tags": "shorts,pump and dump,crypto scam,meme coin,crypto safety,pixel art,geopolcoins",
   "video": "pump-dump.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-12-09"
+  "posted": "2026-12-09"
  },
  {
   "id": "check-token",
@@ -394,7 +394,7 @@
   "tags": "shorts,Solana,token checker,crypto safety,rug pull,DYOR,pixel art,geopolcoins",
   "video": "check-token.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-12-11"
+  "posted": "2026-12-11"
  },
  {
   "id": "redflags-5-nl",
@@ -850,7 +850,7 @@
   "tags": "shorts,seed phrase,dompet kripto,keamanan kripto,geopolcoins",
   "video": "seed-phrase-id.mp4",
   "voice": "chatterbox:george",
-  "slot": "2026-12-10"
+  "posted": "2026-12-10"
  },
  {
   "id": "quiz-scam-or-not-1",
@@ -1024,8 +1024,8 @@
   "title": "¿Estafa o no? Ponte a prueba en 30 segundos #Shorts",
   "description": "¿Estafa o no? Adivina antes de la respuesta. Seguridad cripto en 30 segundos.",
   "tags": "estafa cripto,estafa o no,seguridad cripto,frase semilla,quiz,shorts,geopolcoins",
-  "slot": "2026-12-12",
-  "video": "quiz-estafa-o-no-1.mp4"
+  "video": "quiz-estafa-o-no-1.mp4",
+  "posted": "2026-12-12"
  },
  {
   "id": "fake-support-nl",
@@ -1303,5 +1303,165 @@
   "tags": "estafa cripto,falso soporte,seguridad cripto,seed phrase,phishing,shorts,geopolcoins",
   "video": "fake-support-es.mp4",
   "slot": "2026-12-19"
+ },
+ {
+  "id": "quiz-golpe-ou-nao-1",
+  "lang": "pt",
+  "kind": "quiz",
+  "hook": [
+   "GOLPE OU NAO?",
+   "ADIVINHE PRIMEIRO!"
+  ],
+  "hook_line": "Golpe ou não? Adivinhe antes da minha resposta!",
+  "items": [
+   [
+    "Suporte: sua carteira foi bloqueada. Confirme aqui com sua seed phrase.",
+    "Golpe! O suporte de verdade nunca pede sua seed phrase.",
+    "scam"
+   ],
+   [
+    "Parabéns! Você ganhou 2.000 USDT. Pague uma pequena taxa para receber.",
+    "Golpe! Se precisa pagar para receber um prêmio, não existe prêmio.",
+    "scam"
+   ],
+   [
+    "Sua corretora sugere ativar a verificação em duas etapas.",
+    "Seguro! Duas etapas deixam sua conta muito mais difícil de roubar.",
+    "safe"
+   ],
+   [
+    "Um desconhecido no Instagram: invista comigo, lucro garantido todo dia.",
+    "Golpe! Ninguém pode garantir lucro. Bloqueie e siga em frente.",
+    "scam"
+   ],
+   [
+    "Você abre a corretora pelo favorito que você mesmo salvou.",
+    "Seguro! Usar seu próprio favorito evita sites falsos.",
+    "safe"
+   ]
+  ],
+  "end_line": "Quantas você acertou? Conta aqui embaixo!",
+  "title": "Golpe ou não? Teste-se em 30 segundos #Shorts",
+  "description": "Golpe ou não? Adivinhe antes da resposta. Segurança cripto em 30 segundos.",
+  "tags": "golpe cripto,golpe ou não,segurança cripto,seed phrase,quiz,shorts,geopolcoins",
+  "slot": "2026-12-20",
+  "video": "quiz-golpe-ou-nao-1.mp4"
+ },
+ {
+  "id": "fake-airdrops-de",
+  "lang": "de",
+  "hook": [
+   "FAKE AIRDROPS",
+   "5 WARNZEICHEN"
+  ],
+  "hook_line": "So erkennst du einen gefälschten Krypto-Airdrop.",
+  "items": [
+   [
+    "GRATIS TOKENS",
+    "Unbekannte Tokens in deinem Wallet? Nicht anfassen."
+   ],
+   [
+    "WALLET VERBINDEN",
+    "Eine Seite will dein Wallet zum Abholen? Vorsicht, Falle."
+   ],
+   [
+    "SEED PHRASE",
+    "Kein echter Airdrop fragt jemals nach deiner Seed Phrase."
+   ],
+   [
+    "ERST ZAHLEN",
+    "Gebühr vorab für Gratis-Tokens? Das ist Betrug."
+   ],
+   [
+    "NUR HEUTE",
+    "Zeitdruck soll dich vom Nachdenken abhalten."
+   ]
+  ],
+  "end_line": "Im Zweifel: ignorieren und selbst prüfen.",
+  "title": "Fake Krypto-Airdrops: 5 Warnzeichen #Shorts",
+  "description": "Unbekannte Gratis-Tokens, Wallet verbinden, Seed Phrase, Gebühr vorab und Zeitdruck: 5 Warnzeichen für einen gefälschten Krypto-Airdrop.",
+  "tags": "krypto betrug,airdrop,fake airdrop,krypto sicherheit,seed phrase,shorts,geopolcoins",
+  "slot": "2026-12-21",
+  "video": "fake-airdrops-de.mp4"
+ },
+ {
+  "id": "quiz-arnaque-ou-pas-2",
+  "lang": "fr",
+  "kind": "quiz",
+  "hook": [
+   "ARNAQUE OU PAS?",
+   "MANCHE 2!"
+  ],
+  "hook_line": "Arnaque ou pas, manche deux ! Devine avant ma réponse !",
+  "items": [
+   [
+    "Un « conseiller » sur Telegram : je gère ton argent, 10 % par semaine garantis.",
+    "Arnaque ! Aucun rendement n'est garanti. Bloque et passe ton chemin.",
+    "scam"
+   ],
+   [
+    "Tu notes ta seed phrase sur papier et tu la ranges chez toi.",
+    "Sûr ! Sur papier, hors ligne, personne ne peut la voler à distance.",
+    "safe"
+   ],
+   [
+    "Un site te demande de connecter ton portefeuille pour réclamer un cadeau.",
+    "Arnaque ! Ce genre de site vide les portefeuilles. Ferme la page.",
+    "scam"
+   ],
+   [
+    "Ton ami t'écrit d'un nouveau numéro : prête-moi 200 euros en crypto, vite !",
+    "Arnaque ! Appelle ton ami sur son ancien numéro avant tout.",
+    "scam"
+   ],
+   [
+    "Tu vérifies l'adresse de réception avant d'envoyer, caractère par caractère.",
+    "Sûr ! Vérifier l'adresse évite les mauvaises surprises.",
+    "safe"
+   ]
+  ],
+  "end_line": "Combien de bonnes réponses ? Dis-le en commentaire !",
+  "title": "Arnaque ou pas ? Manche 2 : teste-toi #Shorts",
+  "description": "Arnaque ou pas ? Manche 2. Devine avant la réponse. La sécurité crypto en 30 secondes.",
+  "tags": "arnaque crypto,arnaque ou pas,sécurité crypto,seed phrase,quiz,shorts,geopolcoins",
+  "slot": "2026-12-22",
+  "video": "quiz-arnaque-ou-pas-2.mp4"
+ },
+ {
+  "id": "fake-apps",
+  "lang": "en",
+  "hook": [
+   "FAKE WALLET APP",
+   "5 SIGNS"
+  ],
+  "hook_line": "Five signs a crypto wallet app is fake.",
+  "items": [
+   [
+    "NEW DEVELOPER",
+    "Check the developer name matches the official website."
+   ],
+   [
+    "FEW REVIEWS",
+    "A brand new copy with few or fake reviews is a red flag."
+   ],
+   [
+    "ODD SPELLING",
+    "One wrong letter in the name or logo? Walk away."
+   ],
+   [
+    "ASKS FOR SEED",
+    "An app asking to import your seed right away is a trap."
+   ],
+   [
+    "LINK IN A DM",
+    "Only download from the link on the official site."
+   ]
+  ],
+  "end_line": "Official site first, app store second!",
+  "title": "Fake crypto wallet apps: 5 signs to spot them #Shorts",
+  "description": "Wrong developer, few reviews, odd spelling, asks for your seed phrase, link from a DM: 5 signs a crypto wallet app is fake.",
+  "tags": "crypto scam,fake wallet app,crypto safety,seed phrase,wallet,shorts,geopolcoins",
+  "slot": "2026-12-23",
+  "video": "fake-apps.mp4"
  }
 ]

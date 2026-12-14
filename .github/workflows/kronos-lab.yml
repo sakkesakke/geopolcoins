@@ -49,6 +49,7 @@ jobs:
           path: part-${{ matrix.coin }}.json
 
   join:
+    timeout-minutes: 10
     needs: forecast
     runs-on: ubuntu-latest
     steps:

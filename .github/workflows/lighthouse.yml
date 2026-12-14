@@ -10,6 +10,7 @@ permissions:
 
 jobs:
   lighthouse:
+    timeout-minutes: 30
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -24,3 +25,8 @@ jobs:
             https://geopolcoins.xyz/raid.html
           uploadArtifacts: true
           runs: 1
+
+# Cancel superseded runs so repeated pushes cannot accumulate jobs.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true

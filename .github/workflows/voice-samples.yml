@@ -44,3 +44,8 @@ jobs:
           mkdir -p .media/voice-samples
           cp .samples/*.mp3 tools/shorts/voices/*.wav .media/voice-samples/
           cd .media && git add voice-samples && git commit -qm "Voice samples" && git push -q origin HEAD:media
+
+# Cancel superseded runs so repeated pushes cannot accumulate jobs.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true

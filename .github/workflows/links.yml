@@ -11,6 +11,7 @@ permissions:
 
 jobs:
   links:
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -33,3 +34,8 @@ jobs:
           title: Broken links found
           content-filepath: ./lychee/out.md
           labels: links
+
+# Cancel superseded runs so repeated pushes cannot accumulate jobs.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true

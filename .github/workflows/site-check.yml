@@ -10,6 +10,7 @@ permissions:
 
 jobs:
   check:
+    timeout-minutes: 30
     runs-on: ubuntu-latest
     steps:
       - name: Key pages respond and contain what they should
@@ -46,3 +47,8 @@ jobs:
             "https://zslzbfbqrtfpvgbjhssd.supabase.co/rest/v1/battle_days?select=day&limit=1")
           if [ "$code" != "200" ]; then echo "::error::battle_days returned $code"; fail=1; else echo "OK battles"; fi
           exit $fail
+
+# Cancel superseded runs so repeated pushes cannot accumulate jobs.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true

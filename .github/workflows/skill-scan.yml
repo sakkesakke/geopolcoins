@@ -59,3 +59,8 @@ jobs:
           name: skillspector-reports
           path: reports/
           retention-days: 14
+
+# Cancel superseded runs so repeated pushes cannot accumulate jobs.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true

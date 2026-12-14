@@ -30,8 +30,19 @@ Deno.serve(async (req) => {
   const expected = (Deno.env.get("KOFI_VERIFICATION_TOKEN") ?? "").trim();
   if (expected.length < 8) return text(503, "not configured");
 
-  const raw = await req.text();
-  if (raw.length > MAX_BODY) return text(413, "too large");
+  if (Number(req.headers.get("content-length") ?? 0) > MAX_BODY) return text(413, "too large");
+  const reader = req.body?.getReader();
+  let size = 0; const chunks: Uint8Array[] = [];
+  if (reader) while (true) {
+    const {done, value} = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > MAX_BODY) {await reader.cancel(); return text(413, "too large");}
+    chunks.push(value);
+  }
+  const bytes = new Uint8Array(size); let offset = 0;
+  for (const chunk of chunks) {bytes.set(chunk, offset); offset += chunk.byteLength;}
+  const raw = new TextDecoder().decode(bytes);
 
   let data: Record<string, unknown>;
   try {
@@ -55,6 +66,8 @@ Deno.serve(async (req) => {
   if (!key) return text(503, "no service key");
   const r = await fetch(`${Deno.env.get("SUPABASE_URL")}/rest/v1/rpc/kofi_record`, {
     method: "POST",
+    redirect: "error",
+    signal: AbortSignal.timeout(10000),
     headers: { ...key.header, "content-type": "application/json" },
     body: JSON.stringify({ p: data }),
   });

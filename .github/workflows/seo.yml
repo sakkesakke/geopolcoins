@@ -11,6 +11,7 @@ permissions:
 
 jobs:
   seo:
+    timeout-minutes: 30
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -18,3 +19,8 @@ jobs:
         run: python3 tools/seo_audit.py
       - name: Security basics (CSP on every page, safe links, no keys)
         run: python3 tools/security_audit.py
+
+# Cancel superseded runs so repeated pushes cannot accumulate jobs.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true

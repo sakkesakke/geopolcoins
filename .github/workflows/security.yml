@@ -13,6 +13,7 @@ permissions:
 
 jobs:
   secrets:
+    timeout-minutes: 30
     name: No secrets in the repo
     runs-on: ubuntu-latest
     steps:
@@ -25,6 +26,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   codeql:
+    timeout-minutes: 30
     name: CodeQL (JavaScript in the HTML pages)
     runs-on: ubuntu-latest
     permissions:
@@ -37,3 +39,8 @@ jobs:
           languages: javascript-typescript
           queries: security-extended
       - uses: github/codeql-action/analyze@v4
+
+# Cancel superseded runs so repeated pushes cannot accumulate jobs.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true

@@ -1,3 +1,4 @@
+import {requestBudget} from '../_shared/safety.ts';
 // Ko-fi webhook -> CRM.
 // Ko-fi posts application/x-www-form-urlencoded with one field "data" (a JSON string).
 // We only accept it when data.verification_token matches the secret KOFI_VERIFICATION_TOKEN
@@ -61,6 +62,8 @@ Deno.serve(async (req) => {
     return text(401, "unauthorized");
   }
   delete data.verification_token;
+  try {if(!await requestBudget("kofi-webhook"))return text(429,"daily limit");}
+  catch {return text(503,"temporarily unavailable");}
 
   const key = serviceKey();
   if (!key) return text(503, "no service key");

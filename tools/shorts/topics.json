@@ -1062,7 +1062,7 @@
   "description": "Ze bellen jou, vragen je herstelzin, zetten druk, willen je scherm zien of sturen een raar adres. Zo herken je een nep-helpdesk.",
   "tags": "crypto oplichting,nep helpdesk,crypto veiligheid,seed phrase,phishing,shorts,geopolcoins",
   "video": "fake-support-nl.mp4",
-  "slot": "2026-12-13"
+  "posted": "2026-12-13"
  },
  {
   "id": "quiz-scam-or-not-2",
@@ -1105,7 +1105,7 @@
   "description": "Scam or not? Round 2. Guess before the answer. Crypto safety in 30 seconds.",
   "tags": "crypto scam,scam or not,crypto safety,quiz,fake giveaway,shorts,geopolcoins",
   "video": "quiz-scam-or-not-2.mp4",
-  "slot": "2026-12-14"
+  "posted": "2026-12-14"
  },
  {
   "id": "fake-sites-fr",
@@ -1142,7 +1142,7 @@
   "description": "Adresse bizarre, pub sponsorisée, seed phrase demandée, compte à rebours, gains garantis : 5 signes d'un faux site crypto.",
   "tags": "arnaque crypto,faux site,phishing,sécurité crypto,seed phrase,shorts,geopolcoins",
   "video": "fake-sites-fr.mp4",
-  "slot": "2026-12-15"
+  "posted": "2026-12-15"
  },
  {
   "id": "quiz-betrug-oder-nicht-1",
@@ -1463,5 +1463,128 @@
   "tags": "crypto scam,fake wallet app,crypto safety,seed phrase,wallet,shorts,geopolcoins",
   "slot": "2026-12-23",
   "video": "fake-apps.mp4"
+ },
+ {
+  "id": "quiz-estafa-o-no-2",
+  "lang": "es",
+  "kind": "quiz",
+  "hook": [
+   "¿ESTAFA O NO?",
+   "RONDA 2"
+  ],
+  "hook_line": "¿Estafa o no? Ronda dos. ¡Adivina antes que yo!",
+  "items": [
+   [
+    "Un «experto» te mete en un grupo de WhatsApp: señales secretas, ganancias seguras.",
+    "¡Estafa! Nadie regala ganancias seguras. Sal del grupo.",
+    "scam"
+   ],
+   [
+    "Antes de enviar mucho, mandas primero una cantidad pequeña de prueba.",
+    "¡Seguro! Una prueba pequeña evita errores grandes.",
+    "safe"
+   ],
+   [
+    "Perdiste tus criptos. Una empresa promete recuperarlas si pagas por adelantado.",
+    "¡Estafa! Es una segunda trampa para quien ya perdió dinero.",
+    "scam"
+   ],
+   [
+    "Un código QR pegado en la calle: escanéalo y recibe cripto gratis.",
+    "¡Estafa! Un QR desconocido puede llevarte a un sitio falso.",
+    "scam"
+   ],
+   [
+    "Usas una contraseña larga y distinta para cada cuenta.",
+    "¡Seguro! Si roban una, las demás siguen protegidas.",
+    "safe"
+   ]
+  ],
+  "end_line": "¿Cuántas acertaste? ¡Dímelo abajo!",
+  "title": "¿Estafa o no? Ronda 2: ponte a prueba #Shorts",
+  "description": "¿Estafa o no? Ronda 2. Adivina antes de la respuesta. Seguridad cripto en 30 segundos.",
+  "tags": "estafa cripto,estafa o no,seguridad cripto,código qr,quiz,shorts,geopolcoins",
+  "slot": "2026-12-24",
+  "video": "quiz-estafa-o-no-2.mp4"
+ },
+ {
+  "id": "fake-jobs-nl",
+  "lang": "nl",
+  "hook": [
+   "NEPJOB ONLINE",
+   "5 SIGNALEN"
+  ],
+  "hook_line": "Vijf signalen dat een online job een crypto-val is.",
+  "items": [
+   [
+    "BERICHT UIT HET NIETS",
+    "Een onbekende biedt je via WhatsApp of Telegram een job aan."
+   ],
+   [
+    "EERST BETALEN",
+    "Een echte werkgever vraagt je nooit om eerst crypto te storten."
+   ],
+   [
+    "LIKES VOOR GELD",
+    "Geld voor likes en reviews? Dat is vaak het lokaas."
+   ],
+   [
+    "KLEINE WINST",
+    "Eerst krijg je een beetje uitbetaald, daarna vragen ze veel meer."
+   ],
+   [
+    "GELD ZIT VAST",
+    "Moet je betalen om je geld op te nemen? Stop meteen."
+   ]
+  ],
+  "end_line": "Twijfel? Vraag het eerst aan iemand die je vertrouwt.",
+  "title": "Nepjobs met crypto: 5 signalen #Shorts",
+  "description": "Een bericht uit het niets, eerst crypto storten, geld voor likes, een kleine eerste uitbetaling en geld dat vastzit: zo herken je een nepjob.",
+  "tags": "crypto oplichting,nepjob,online werk scam,crypto veiligheid,whatsapp fraude,shorts,geopolcoins",
+  "slot": "2026-12-25",
+  "video": "fake-jobs-nl.mp4"
+ },
+ {
+  "id": "quiz-scam-or-not-3",
+  "lang": "en",
+  "kind": "quiz",
+  "hook": [
+   "SCAM OR NOT?",
+   "ROUND 3"
+  ],
+  "hook_line": "Scam or not? Round three. Guess before I tell you!",
+  "items": [
+   [
+    "A recruiter offers easy online work. First, deposit crypto to unlock your tasks.",
+    "Scam! A real job never asks you to pay first.",
+    "scam"
+   ],
+   [
+    "You send a small test amount before a big transfer.",
+    "Safe! A small test can save you from a big mistake.",
+    "safe"
+   ],
+   [
+    "Holiday gift! Scan this QR code to receive free tokens.",
+    "Scam! Holiday giveaways are classic bait. Do not scan.",
+    "scam"
+   ],
+   [
+    "A caller says your account is hacked. Move your coins to a safe wallet now.",
+    "Scam! That safe wallet belongs to the thief. Hang up.",
+    "scam"
+   ],
+   [
+    "You remove old site permissions from your wallet.",
+    "Safe! Fewer permissions means fewer ways in.",
+    "safe"
+   ]
+  ],
+  "end_line": "How many did you get right? Tell me below!",
+  "title": "Scam or not? Round 3: holiday edition #Shorts",
+  "description": "Scam or not? Round 3, holiday edition. Guess before the answer. Crypto safety in 30 seconds.",
+  "tags": "crypto scam,scam or not,crypto safety,quiz,holiday scam,job scam,shorts,geopolcoins",
+  "slot": "2026-12-26",
+  "video": "quiz-scam-or-not-3.mp4"
  }
 ]

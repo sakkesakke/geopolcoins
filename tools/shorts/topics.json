@@ -1185,7 +1185,7 @@
   "description": "Betrug oder nicht? Rate vor der Antwort. Krypto-Sicherheit in 30 Sekunden.",
   "tags": "krypto betrug,betrug oder nicht,krypto sicherheit,seed phrase,quiz,shorts,geopolcoins",
   "video": "quiz-betrug-oder-nicht-1.mp4",
-  "slot": "2026-12-16"
+  "posted": "2026-12-16"
  },
  {
   "id": "fake-sites-pt",
@@ -1222,7 +1222,7 @@
   "description": "Endereço estranho, anúncio patrocinado, pedido de seed phrase, contagem regressiva e lucro garantido: 5 sinais de um site cripto falso.",
   "tags": "golpe cripto,site falso,phishing,segurança cripto,seed phrase,shorts,geopolcoins",
   "video": "fake-sites-pt.mp4",
-  "slot": "2026-12-17"
+  "posted": "2026-12-17"
  },
  {
   "id": "quiz-scam-of-niet-2",
@@ -1265,7 +1265,7 @@
   "description": "Scam of niet? Ronde 2. Raad voor het antwoord komt. Crypto-veiligheid in 30 seconden.",
   "tags": "crypto oplichting,scam of niet,crypto veiligheid,herstelzin,quiz,shorts,geopolcoins",
   "video": "quiz-scam-of-niet-2.mp4",
-  "slot": "2026-12-18"
+  "posted": "2026-12-18"
  },
  {
   "id": "fake-support-es",
@@ -1302,7 +1302,7 @@
   "description": "Te escriben ellos, piden tu frase de recuperación, meten prisa, quieren ver tu pantalla o mandan un enlace raro. Así reconoces un falso soporte.",
   "tags": "estafa cripto,falso soporte,seguridad cripto,seed phrase,phishing,shorts,geopolcoins",
   "video": "fake-support-es.mp4",
-  "slot": "2026-12-19"
+  "posted": "2026-12-19"
  },
  {
   "id": "quiz-golpe-ou-nao-1",
@@ -1586,5 +1586,161 @@
   "tags": "crypto scam,scam or not,crypto safety,quiz,holiday scam,job scam,shorts,geopolcoins",
   "slot": "2026-12-26",
   "video": "quiz-scam-or-not-3.mp4"
+ },
+ {
+  "id": "fake-investment-pt",
+  "lang": "pt",
+  "hook": [
+   "GOLPE DO GRUPO",
+   "5 SINAIS"
+  ],
+  "hook_line": "Cinco sinais de um falso grupo de investimento.",
+  "items": [
+   [
+    "CONVITE SURPRESA",
+    "Alguém te colocou num grupo sem pedir? Saia."
+   ],
+   [
+    "PRINTS DE LUCRO",
+    "Imagens de ganhos são fáceis de falsificar."
+   ],
+   [
+    "TODOS ELOGIAM",
+    "Muitos membros podem ser perfis falsos do golpista."
+   ],
+   [
+    "SITE DESCONHECIDO",
+    "Mandam depositar numa plataforma que só eles conhecem."
+   ],
+   [
+    "TAXA PARA SACAR",
+    "Pedem mais dinheiro para liberar o seu? É golpe."
+   ]
+  ],
+  "end_line": "Na dúvida, não envie nada e peça ajuda!",
+  "title": "Falso grupo de investimento: 5 sinais de golpe #Shorts",
+  "description": "Convite surpresa, prints de lucro, elogios falsos, site desconhecido e taxa para sacar: 5 sinais de um falso grupo de investimento cripto.",
+  "tags": "golpe cripto,grupo de investimento,golpe whatsapp,segurança cripto,golpe telegram,shorts,geopolcoins",
+  "video": "fake-investment-pt.mp4"
+ },
+ {
+  "id": "quiz-betrug-oder-nicht-2",
+  "lang": "de",
+  "kind": "quiz",
+  "hook": [
+   "BETRUG ODER NICHT?",
+   "RUNDE 2"
+  ],
+  "hook_line": "Betrug oder nicht? Runde zwei. Rate vor mir!",
+  "items": [
+   [
+    "Paket-SMS: Zahle 1,99 Euro Zoll in Krypto über diesen Link.",
+    "Betrug! Kein Paketdienst verlangt Krypto per SMS.",
+    "scam"
+   ],
+   [
+    "Du sperrst dein Handy mit einer PIN und hältst es aktuell.",
+    "Sicher! So schützt du auch deine Wallet-App.",
+    "safe"
+   ],
+   [
+    "Ein Anrufer will per Fernzugriff dein Wallet reparieren.",
+    "Betrug! Lass niemanden auf deinen Bildschirm. Leg auf.",
+    "scam"
+   ],
+   [
+    "Eine Firma holt verlorene Coins zurück, wenn du vorher zahlst.",
+    "Betrug! Das ist die zweite Falle nach der ersten.",
+    "scam"
+   ],
+   [
+    "Du prüfst die Empfängeradresse, bevor du etwas sendest.",
+    "Sicher! Eine Überweisung lässt sich nicht zurückholen.",
+    "safe"
+   ]
+  ],
+  "end_line": "Wie viele hattest du richtig? Schreib es unten!",
+  "title": "Betrug oder nicht? Runde 2: Teste dich #Shorts",
+  "description": "Betrug oder nicht? Runde 2. Rate vor der Antwort. Krypto-Sicherheit in 30 Sekunden.",
+  "tags": "krypto betrug,betrug oder nicht,krypto sicherheit,paket sms,fernzugriff,quiz,shorts,geopolcoins",
+  "video": "quiz-betrug-oder-nicht-2.mp4"
+ },
+ {
+  "id": "hacked-steps-fr",
+  "lang": "fr",
+  "hook": [
+   "WALLET PIRATE ?",
+   "5 REFLEXES"
+  ],
+  "hook_line": "Portefeuille piraté ? Cinq réflexes à avoir.",
+  "items": [
+   [
+    "RESTE CALME",
+    "Les escrocs profitent de la panique. Respire."
+   ],
+   [
+    "NOUVEAU WALLET",
+    "Crée un nouveau portefeuille sur un appareil sain."
+   ],
+   [
+    "DEPLACE LE RESTE",
+    "Transfère ce qui reste vers ce nouveau portefeuille."
+   ],
+   [
+    "GARDE LES PREUVES",
+    "Note les adresses, les dates et les messages."
+   ],
+   [
+    "PORTE PLAINTE",
+    "Signale le vol à la police et à ta plateforme."
+   ]
+  ],
+  "end_line": "Ne paie jamais quelqu'un qui promet de tout récupérer !",
+  "title": "Portefeuille crypto piraté : 5 réflexes à avoir #Shorts",
+  "description": "Rester calme, créer un nouveau portefeuille, déplacer le reste, garder les preuves, porter plainte : 5 réflexes si ton portefeuille crypto est piraté.",
+  "tags": "portefeuille piraté,arnaque crypto,sécurité crypto,wallet,porter plainte,shorts,geopolcoins",
+  "video": "hacked-steps-fr.mp4"
+ },
+ {
+  "id": "quiz-scam-of-niet-3",
+  "lang": "nl",
+  "kind": "quiz",
+  "hook": [
+   "SCAM OF NIET?",
+   "RONDE 3"
+  ],
+  "hook_line": "Scam of niet? Ronde drie. Raad jij het eerst?",
+  "items": [
+   [
+    "Mama, dit is mijn nieuw nummer. Kan je snel geld sturen?",
+    "Scam! Bel eerst het oude nummer van je kind.",
+    "scam"
+   ],
+   [
+    "Je gebruikt voor elke account een ander, lang wachtwoord.",
+    "Veilig! Lekt er één uit, dan blijft de rest dicht.",
+    "safe"
+   ],
+   [
+    "Een bekend gezicht belooft in een video snelle cryptowinst.",
+    "Scam! Zulke video's zijn vaak met AI nagemaakt.",
+    "scam"
+   ],
+   [
+    "Je kan je geld opnemen, maar betaal eerst nog belasting aan ons.",
+    "Scam! Belasting betaal je nooit aan zo'n platform.",
+    "scam"
+   ],
+   [
+    "Je test eerst met een klein bedrag voor je alles verstuurt.",
+    "Veilig! Zo merk je een fout voor het te laat is.",
+    "safe"
+   ]
+  ],
+  "end_line": "Hoeveel had je juist? Zet het in de reacties!",
+  "title": "Scam of niet? Ronde 3: trap jij erin? #Shorts",
+  "description": "Scam of niet? Ronde 3. Raad voor het antwoord komt. Online veiligheid in 30 seconden.",
+  "tags": "scam of niet,crypto oplichting,whatsapp fraude,deepfake,online veiligheid,quiz,shorts,geopolcoins",
+  "video": "quiz-scam-of-niet-3.mp4"
  }
 ]

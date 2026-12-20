@@ -51,12 +51,12 @@
  },
  {
   "week": "2026-W51",
-  "pools": 20,
-  "any": 0,
-  "thin": 0,
+  "pools": 90,
+  "any": 12,
+  "thin": 12,
   "nosell": 0,
-  "vol": 15,
-  "pump": 35,
-  "crash": 10
+  "vol": 17,
+  "pump": 9,
+  "crash": 19
  }
 ]

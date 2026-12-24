@@ -1381,8 +1381,8 @@
   "title": "Fake Krypto-Airdrops: 5 Warnzeichen #Shorts",
   "description": "Unbekannte Gratis-Tokens, Wallet verbinden, Seed Phrase, Gebühr vorab und Zeitdruck: 5 Warnzeichen für einen gefälschten Krypto-Airdrop.",
   "tags": "krypto betrug,airdrop,fake airdrop,krypto sicherheit,seed phrase,shorts,geopolcoins",
-  "slot": "2026-12-21",
-  "video": "fake-airdrops-de.mp4"
+  "video": "fake-airdrops-de.mp4",
+  "posted": "2026-12-21"
  },
  {
   "id": "quiz-arnaque-ou-pas-2",
@@ -1424,8 +1424,8 @@
   "title": "Arnaque ou pas ? Manche 2 : teste-toi #Shorts",
   "description": "Arnaque ou pas ? Manche 2. Devine avant la réponse. La sécurité crypto en 30 secondes.",
   "tags": "arnaque crypto,arnaque ou pas,sécurité crypto,seed phrase,quiz,shorts,geopolcoins",
-  "slot": "2026-12-22",
-  "video": "quiz-arnaque-ou-pas-2.mp4"
+  "video": "quiz-arnaque-ou-pas-2.mp4",
+  "posted": "2026-12-22"
  },
  {
   "id": "fake-apps",
@@ -1461,8 +1461,8 @@
   "title": "Fake crypto wallet apps: 5 signs to spot them #Shorts",
   "description": "Wrong developer, few reviews, odd spelling, asks for your seed phrase, link from a DM: 5 signs a crypto wallet app is fake.",
   "tags": "crypto scam,fake wallet app,crypto safety,seed phrase,wallet,shorts,geopolcoins",
-  "slot": "2026-12-23",
-  "video": "fake-apps.mp4"
+  "video": "fake-apps.mp4",
+  "posted": "2026-12-23"
  },
  {
   "id": "quiz-estafa-o-no-2",
@@ -1746,5 +1746,119 @@
   "tags": "scam of niet,crypto oplichting,whatsapp fraude,deepfake,online veiligheid,quiz,shorts,geopolcoins",
   "video": "quiz-scam-of-niet-3.mp4",
   "slot": "2026-12-30"
+ },
+ {
+  "id": "new-year-checkup",
+  "lang": "en",
+  "hook": [
+   "NEW YEAR",
+   "CRYPTO CHECKUP"
+  ],
+  "hook_line": "New year, safer crypto. Five quick checks.",
+  "items": [
+   [
+    "UPDATE APPS",
+    "Update your wallet app and your phone first."
+   ],
+   [
+    "CHECK BACKUP",
+    "Is your seed phrase still safe on paper, offline?"
+   ],
+   [
+    "TURN ON 2FA",
+    "Use an authenticator app, not text messages."
+   ],
+   [
+    "REVOKE OLD ACCESS",
+    "Remove token approvals you no longer use."
+   ],
+   [
+    "CLEAN UP",
+    "Delete old apps and links you do not trust."
+   ]
+  ],
+  "end_line": "Five minutes now can save you a lot of stress!",
+  "title": "New year crypto safety checkup: 5 quick steps #Shorts",
+  "description": "Update your apps, check your seed phrase backup, turn on 2FA, revoke old token approvals and clean up: a 5-step crypto safety checkup for the new year.",
+  "tags": "crypto safety,new year,crypto checkup,2fa,seed phrase,token approvals,wallet security,shorts,geopolcoins",
+  "video": "new-year-checkup.mp4"
+ },
+ {
+  "id": "quiz-estafa-o-no-3",
+  "lang": "es",
+  "kind": "quiz",
+  "hook": [
+   "ESTAFA O NO?",
+   "RONDA 3"
+  ],
+  "hook_line": "¿Estafa o no? Ronda tres. ¿Lo adivinas primero?",
+  "items": [
+   [
+    "Felicidades, ganaste un sorteo de Año Nuevo. Paga el envío para recibirlo.",
+    "¡Estafa! Un premio de verdad no te pide pagar.",
+    "scam"
+   ],
+   [
+    "Activas la verificación en dos pasos con una app de autenticación.",
+    "¡Seguro! Así una contraseña robada no basta.",
+    "safe"
+   ],
+   [
+    "Un desconocido te escribe: te enseño a duplicar tu cripto en una semana.",
+    "¡Estafa! Nadie duplica tu dinero sin riesgo.",
+    "scam"
+   ],
+   [
+    "Tu banco te pide por SMS tu código de acceso para desbloquear la cuenta.",
+    "¡Estafa! Tu banco nunca te pide ese código.",
+    "scam"
+   ],
+   [
+    "Escribes tú mismo la dirección web en lugar de pulsar el enlace.",
+    "¡Seguro! Así evitas las webs falsas.",
+    "safe"
+   ]
+  ],
+  "end_line": "¿Cuántas acertaste? ¡Escríbelo en los comentarios!",
+  "title": "¿Estafa o no? Ronda 3: especial Año Nuevo #Shorts",
+  "description": "¿Estafa o no? Ronda 3, especial Año Nuevo. Adivina antes de la respuesta. Seguridad en internet en 30 segundos.",
+  "tags": "estafa o no,estafas cripto,phishing,sms falso,seguridad en internet,quiz,shorts,geopolcoins",
+  "video": "quiz-estafa-o-no-3.mp4"
+ },
+ {
+  "id": "romance-scam-de",
+  "lang": "de",
+  "hook": [
+   "LIEBE ODER BETRUG?",
+   "5 WARNZEICHEN"
+  ],
+  "hook_line": "Online verliebt, und dann geht es um Krypto? Fünf Warnzeichen.",
+  "items": [
+   [
+    "NUR ONLINE",
+    "Die Person will nie per Video telefonieren."
+   ],
+   [
+    "ZU SCHNELL",
+    "Große Gefühle schon nach wenigen Tagen."
+   ],
+   [
+    "KRYPTO-TIPP",
+    "Plötzlich kommt ein toller Investment-Tipp."
+   ],
+   [
+    "EIGENE APP",
+    "Du sollst eine unbekannte Plattform nutzen."
+   ],
+   [
+    "GELD ZURUECK?",
+    "Auszahlen geht nur gegen neue Gebühren."
+   ]
+  ],
+  "end_line": "Sprich mit jemandem, dem du vertraust, bevor du zahlst!",
+  "title": "Liebe oder Krypto-Betrug? 5 Warnzeichen #Shorts",
+  "description": "Nur online, große Gefühle zu schnell, ein Krypto-Tipp, eine unbekannte App und Gebühren fürs Auszahlen: 5 Warnzeichen für Romance-Scams mit Krypto.",
+  "tags": "romance scam,krypto betrug,love scam,online dating,betrug erkennen,shorts,geopolcoins",
+  "video": "romance-scam-de.mp4"
  }
 ]

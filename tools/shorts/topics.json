@@ -1504,8 +1504,8 @@
   "title": "¿Estafa o no? Ronda 2: ponte a prueba #Shorts",
   "description": "¿Estafa o no? Ronda 2. Adivina antes de la respuesta. Seguridad cripto en 30 segundos.",
   "tags": "estafa cripto,estafa o no,seguridad cripto,código qr,quiz,shorts,geopolcoins",
-  "slot": "2026-12-24",
-  "video": "quiz-estafa-o-no-2.mp4"
+  "video": "quiz-estafa-o-no-2.mp4",
+  "posted": "2026-12-24"
  },
  {
   "id": "fake-jobs-nl",
@@ -1541,8 +1541,8 @@
   "title": "Nepjobs met crypto: 5 signalen #Shorts",
   "description": "Een bericht uit het niets, eerst crypto storten, geld voor likes, een kleine eerste uitbetaling en geld dat vastzit: zo herken je een nepjob.",
   "tags": "crypto oplichting,nepjob,online werk scam,crypto veiligheid,whatsapp fraude,shorts,geopolcoins",
-  "slot": "2026-12-25",
-  "video": "fake-jobs-nl.mp4"
+  "video": "fake-jobs-nl.mp4",
+  "posted": "2026-12-25"
  },
  {
   "id": "quiz-scam-or-not-3",
@@ -1584,8 +1584,8 @@
   "title": "Scam or not? Round 3: holiday edition #Shorts",
   "description": "Scam or not? Round 3, holiday edition. Guess before the answer. Crypto safety in 30 seconds.",
   "tags": "crypto scam,scam or not,crypto safety,quiz,holiday scam,job scam,shorts,geopolcoins",
-  "slot": "2026-12-26",
-  "video": "quiz-scam-or-not-3.mp4"
+  "video": "quiz-scam-or-not-3.mp4",
+  "posted": "2026-12-26"
  },
  {
   "id": "fake-investment-pt",
@@ -1860,5 +1860,161 @@
   "description": "Nur online, große Gefühle zu schnell, ein Krypto-Tipp, eine unbekannte App und Gebühren fürs Auszahlen: 5 Warnzeichen für Romance-Scams mit Krypto.",
   "tags": "romance scam,krypto betrug,love scam,online dating,betrug erkennen,shorts,geopolcoins",
   "video": "romance-scam-de.mp4"
+ },
+ {
+  "id": "quiz-arnaque-ou-pas-3",
+  "lang": "fr",
+  "kind": "quiz",
+  "hook": [
+   "ARNAQUE OU PAS ?",
+   "MANCHE 3"
+  ],
+  "hook_line": "Arnaque ou pas ? Manche trois. Devine avant ma réponse !",
+  "items": [
+   [
+    "Bonne année ! Clique ici pour recevoir 50 tokens offerts par ton exchange.",
+    "Arnaque ! Les cadeaux surprise par lien sont un piège classique.",
+    "scam"
+   ],
+   [
+    "Tu tapes toi-même l'adresse de ton exchange au lieu de cliquer sur un lien.",
+    "Sûr ! Taper l'adresse évite les faux sites.",
+    "safe"
+   ],
+   [
+    "Un ami te demande ta phrase secrète pour t'aider à réparer ton wallet.",
+    "Arnaque ! Personne n'a besoin de ta phrase secrète. Jamais.",
+    "scam"
+   ],
+   [
+    "Une appli promet de doubler tes cryptos en 24 heures, garanti.",
+    "Arnaque ! Un gain garanti, ça n'existe pas.",
+    "scam"
+   ],
+   [
+    "Tu actives la double authentification avec une appli dédiée.",
+    "Sûr ! Ça bloque beaucoup de piratages.",
+    "safe"
+   ]
+  ],
+  "end_line": "Combien de bonnes réponses ? Dis-le en commentaire !",
+  "title": "Arnaque ou pas ? Manche 3 : spécial nouvel an #Shorts",
+  "description": "Arnaque ou pas ? Manche 3, spécial nouvel an. Devine avant la réponse. La sécurité crypto en 30 secondes.",
+  "tags": "arnaque crypto,arnaque ou pas,sécurité crypto,quiz,phrase secrète,nouvel an,shorts,geopolcoins",
+  "video": "quiz-arnaque-ou-pas-3.mp4"
+ },
+ {
+  "id": "sim-swap-pt",
+  "lang": "pt",
+  "hook": [
+   "TROCA DE CHIP",
+   "5 DEFESAS"
+  ],
+  "hook_line": "Golpe da troca de chip: cinco formas de se proteger.",
+  "items": [
+   [
+    "PIN NO CHIP",
+    "Ative um PIN no seu chip do celular."
+   ],
+   [
+    "APP DE 2FA",
+    "Use um app autenticador, não SMS."
+   ],
+   [
+    "SINAL SUMIU?",
+    "Celular sem sinal do nada? Ligue para a operadora."
+   ],
+   [
+    "NÚMERO PRIVADO",
+    "Não mostre seu número em perfis públicos."
+   ],
+   [
+    "SENHA NA OPERADORA",
+    "Peça uma senha extra para mudanças na sua linha."
+   ]
+  ],
+  "end_line": "Proteja seu número e você protege suas contas!",
+  "title": "Golpe da troca de chip: 5 formas de se proteger #Shorts",
+  "description": "PIN no chip, app autenticador, atenção ao sinal, número privado e senha na operadora: 5 defesas contra o golpe da troca de chip (SIM swap).",
+  "tags": "sim swap,troca de chip,golpe cripto,segurança cripto,2fa,golpe celular,shorts,geopolcoins",
+  "video": "sim-swap-pt.mp4"
+ },
+ {
+  "id": "quiz-scam-or-not-4",
+  "lang": "en",
+  "kind": "quiz",
+  "hook": [
+   "SCAM OR NOT?",
+   "ROUND 4"
+  ],
+  "hook_line": "Scam or not? Round four. Guess before I tell you!",
+  "items": [
+   [
+    "New year bonus! Connect your wallet to claim your loyalty reward.",
+    "Scam! Claim pages like this drain wallets.",
+    "scam"
+   ],
+   [
+    "You check a token's contract address on the project's official site.",
+    "Safe! Always check the address at the source.",
+    "safe"
+   ],
+   [
+    "A stranger on social media offers to manage your trades for a small fee.",
+    "Scam! Account managers you never asked for are bait.",
+    "scam"
+   ],
+   [
+    "Your wallet app asks you to update, and you update it from the official app store.",
+    "Safe! Official stores are the right place to update.",
+    "safe"
+   ],
+   [
+    "Support sends you a link to sync your wallet and enter your seed phrase.",
+    "Scam! Never type your seed phrase on a website.",
+    "scam"
+   ]
+  ],
+  "end_line": "How many did you get right? Tell me below!",
+  "title": "Scam or not? Round 4: new year edition #Shorts",
+  "description": "Scam or not? Round 4, new year edition. Guess before the answer. Crypto safety in 30 seconds.",
+  "tags": "crypto scam,scam or not,crypto safety,quiz,wallet drainer,seed phrase,shorts,geopolcoins",
+  "video": "quiz-scam-or-not-4.mp4"
+ },
+ {
+  "id": "phishing-mail-nl",
+  "lang": "nl",
+  "hook": [
+   "NEPMAIL",
+   "5 SIGNALEN"
+  ],
+  "hook_line": "Vijf signalen van een nepmail over je crypto.",
+  "items": [
+   [
+    "HAAST",
+    "Nu handelen of je account sluit? Dat is druk zetten."
+   ],
+   [
+    "RAAR ADRES",
+    "Kijk naar het echte adres van de afzender."
+   ],
+   [
+    "LINK IN DE MAIL",
+    "Klik niet. Ga zelf naar de site of de app."
+   ],
+   [
+    "SEED PHRASE",
+    "Vraagt een mail je herstelzin? Altijd nep."
+   ],
+   [
+    "TE MOOI",
+    "Gratis tokens of bonus? Wees extra voorzichtig."
+   ]
+  ],
+  "end_line": "Twijfel je? Verwijder de mail en check het zelf!",
+  "title": "Nepmail over je crypto: 5 signalen #Shorts",
+  "description": "Haast, een raar adres, een link in de mail, een vraag om je herstelzin en een te mooi aanbod: 5 signalen van een phishingmail over je crypto.",
+  "tags": "phishing,nepmail,crypto scam,crypto veiligheid,seed phrase,oplichting,shorts,geopolcoins",
+  "video": "phishing-mail-nl.mp4"
  }
 ]

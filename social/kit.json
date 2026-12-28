@@ -1,6 +1,6 @@
 {
- "week": "2026-W51",
- "made": "2026-12-20T23:47+00:00",
+ "week": "2026-W53",
+ "made": "2026-12-28T00:11+00:00",
  "posts": [
   {
    "day": "Monday",
@@ -12,13 +12,13 @@
    "day": "Wednesday",
    "label": "Red Flag Report",
    "image": "social/report.png",
-   "text": "🚩 Red Flag Report: we checked 90 trending Solana pools this week.\n\n12% had a serious red flag.\n12% thin liquidity · 0% buys with zero sells · 9% pumped 300%+ in a day\n\nFacts, not signals. NFA.\nhttps://geopolcoins.xyz/report.html"
+   "text": "🚩 Red Flag Report: we checked 20 trending Solana pools this week.\n\n0% had a serious red flag.\n0% thin liquidity · 0% buys with zero sells · 15% pumped 300%+ in a day\n\nFacts, not signals. NFA.\nhttps://geopolcoins.xyz/report.html"
   },
   {
    "day": "Friday",
    "label": "Tip of the week",
    "image": "social/tip.png",
-   "text": "💡 Protect your home from AI and hidden tech: a simple checklist\n\nSecure your router first, put smart devices on a guest network, switch off built-in AI you do not use, check apps that use your microphone and…\n\nhttps://geopolcoins.xyz/blog-protect-your-home-from-ai-and-hidden-tech.html"
+   "text": "💡 How to block ChatGPT and AI tools on school computers\n\nFor a few computers, install a blocker such as Human Override. For the whole school, let IT push a browser URL blocklist (Chrome or Edge policy) and…\n\nhttps://geopolcoins.xyz/blog-how-to-block-ai-on-school-computers.html"
   }
  ]
 }

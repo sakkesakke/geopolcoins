@@ -16,7 +16,7 @@
     <string name="pin_on">Pincode staat aan: AI weer toelaten of de pincode wissen vraagt de pincode.</string>
     <string name="pin_off">Stel een pincode in zodat niemand anders de blokkering in deze app kan uitzetten.</string>
     <string name="ask_pin">Vul eerst de pincode in.</string>
-    <string name="bad_pin">Verkeerde pincode.</string>
+    <string name="bad_pin">Verkeerde pincode. Probeer opnieuw.</string>
     <string name="locked">Te veel foute pincodes. Wacht even en probeer opnieuw.</string>
     <string name="pin_format">Gebruik 4 tot 12 cijfers.</string>
     <string name="always_title">Altijd aan</string>
@@ -34,6 +34,7 @@
     <string name="private_dns_warn">Let op: \"Privé-DNS\" staat op een eigen provider in de Android-instellingen. Daarmee kan de blokkering omzeild worden. Zet het op Uit of Automatisch (Instellingen &gt; Netwerk &gt; Privé-DNS).</string>
     <string name="sensor_title">Sensorcheck</string>
     <string name="sensor_text">Sommige toestellen kunnen via wifi beweging door muren waarnemen, of verbergen een camera of tracker. Veel ervan werken met kleine ESP-chips. Deze check zoekt zulke chips in de buurt. Alles blijft op deze telefoon.</string>
+    <string name="sensor_unavailable">Niet beschikbaar op Android 13 en nieuwer: daar toont Android wifi in de buurt alleen aan apps die je precieze locatie mogen zien. Mindveto vraagt daar niet om.</string>
     <string name="sensor_btn">🔍 Zoek verborgen sensoren in de buurt</string>
     <string name="sensor_scanning">Wifi in de buurt wordt gescand…</string>
     <string name="sensor_wifi_off">Zet eerst wifi aan en probeer opnieuw.</string>

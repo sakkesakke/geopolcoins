@@ -16,7 +16,7 @@
     <string name="pin_on">PIN is set: turning AI back on or removing the PIN needs the PIN.</string>
     <string name="pin_off">Set a PIN so nobody else can turn the block off in this app.</string>
     <string name="ask_pin">Enter the PIN first.</string>
-    <string name="bad_pin">Wrong PIN.</string>
+    <string name="bad_pin">Wrong PIN. Try again.</string>
     <string name="locked">Too many wrong PINs. Wait a moment and try again.</string>
     <string name="pin_format">Use 4 to 12 digits.</string>
     <string name="always_title">Make it always on</string>
@@ -34,6 +34,7 @@
     <string name="private_dns_warn">Warning: \"Private DNS\" is set to a custom provider in Android settings. That can bypass the block. Set it to Off or Automatic (Settings &gt; Network &gt; Private DNS).</string>
     <string name="sensor_title">Sensor check</string>
     <string name="sensor_text">Some gadgets can sense movement through walls using Wi-Fi, or hide a camera or tracker. Many run on small ESP chips. This check looks for such chips nearby. Everything stays on this phone.</string>
+    <string name="sensor_unavailable">Not available on Android 13 and newer: there, Android only shows nearby Wi-Fi to apps that may see your precise location. Mindveto does not ask for that.</string>
     <string name="sensor_btn">🔍 Check for hidden sensors nearby</string>
     <string name="sensor_scanning">Scanning nearby Wi-Fi…</string>
     <string name="sensor_wifi_off">Turn Wi-Fi on first, then try again.</string>

@@ -16,7 +16,7 @@
     <string name="pin_on">PIN actif : réautoriser l’IA ou retirer le PIN demande le PIN.</string>
     <string name="pin_off">Définissez un PIN pour que personne d’autre ne puisse désactiver le blocage dans cette appli.</string>
     <string name="ask_pin">Entrez d’abord le PIN.</string>
-    <string name="bad_pin">Mauvais PIN.</string>
+    <string name="bad_pin">Mauvais PIN. Réessayez.</string>
     <string name="locked">Trop de PIN erronés. Patientez un peu et réessayez.</string>
     <string name="pin_format">Utilisez 4 à 12 chiffres.</string>
     <string name="always_title">Toujours actif</string>
@@ -34,6 +34,7 @@
     <string name="private_dns_warn">Attention : le « DNS privé » est réglé sur un fournisseur personnalisé dans Android. Cela peut contourner le blocage. Réglez-le sur Désactivé ou Automatique (Paramètres &gt; Réseau &gt; DNS privé).</string>
     <string name="sensor_title">Détecteur de capteurs</string>
     <string name="sensor_text">Certains appareils peuvent détecter des mouvements à travers les murs grâce au Wi-Fi, ou cacher une caméra ou un traceur. Beaucoup utilisent de petites puces ESP. Ce contrôle les cherche à proximité. Tout reste sur ce téléphone.</string>
+    <string name="sensor_unavailable">Indisponible sur Android 13 et plus récent : Android n’y montre le Wi-Fi à proximité qu’aux applis autorisées à voir votre position précise. Mindveto ne la demande pas.</string>
     <string name="sensor_btn">🔍 Chercher des capteurs cachés</string>
     <string name="sensor_scanning">Analyse du Wi-Fi à proximité…</string>
     <string name="sensor_wifi_off">Activez d’abord le Wi-Fi, puis réessayez.</string>

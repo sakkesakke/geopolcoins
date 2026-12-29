@@ -29,11 +29,12 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
+import android.widget.Toast;
 
 public class MainActivity extends Activity {
     private static final int BG = 0xFF0D0B16, CARD = 0xFF17142A, TXT = 0xFFF3ECD9, DIM = 0xFFA79FBF, RED = 0xFFFF4F4F, AMBER = 0xFFFFB547, PINK = 0xFFFF5E7A;
     private Button big, pinBtn;
-    private TextView status, msg, pinNote, tlog;
+    private TextView status, msg, pinMsg, pinNote, tlog;
     private EditText pin;
     private final Handler h = new Handler(Looper.getMainLooper());
     private final Runnable tick = new Runnable() { public void run() { refresh(); h.postDelayed(this, 1500); } };
@@ -70,6 +71,8 @@ public class MainActivity extends Activity {
         pin = new EditText(this); pin.setInputType(InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_VARIATION_PASSWORD);
         pin.setTextColor(TXT); pin.setHintTextColor(DIM); pin.setHint(getString(R.string.pin_hint)); pin.setTextSize(18);
         pc.addView(pin, lp(0));
+        // PIN messages stand right under the PIN box: the line under the big button can be off screen or taken by the Private DNS warning
+        pinMsg = text("", 15, RED, true); pinMsg.setVisibility(View.GONE); pinMsg.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE); pc.addView(pinMsg, lp(dp(4)));
         pinBtn = button("", AMBER, Color.BLACK); pinBtn.setOnClickListener(v -> pinAction()); pc.addView(pinBtn, lp(dp(8)));
         pinNote = text("", 12, DIM, false); pc.addView(pinNote, lp(dp(6)));
 
@@ -103,8 +106,9 @@ public class MainActivity extends Activity {
         tlog = text("", 13, TXT, false); tc.addView(tlog, lp(dp(8)));
 
         LinearLayout sc = card(col, getString(R.string.sensor_title));
-        sc.addView(text(getString(R.string.sensor_text), 14, DIM, false));
-        Button sb = button(getString(R.string.sensor_btn), CARD, TXT); sb.setOnClickListener(v -> sensorCheck()); sc.addView(sb, lp(dp(10)));
+        // Android 13+ only shows nearby Wi-Fi to apps with precise location. Mindveto does not ask for that, so say so instead of offering a check that cannot work.
+        sc.addView(text(getString(Build.VERSION.SDK_INT >= 33 ? R.string.sensor_unavailable : R.string.sensor_text), 14, DIM, false));
+        if (Build.VERSION.SDK_INT < 33) { Button sb = button(getString(R.string.sensor_btn), CARD, TXT); sb.setOnClickListener(v -> sensorCheck()); sc.addView(sb, lp(dp(10))); }
 
         LinearLayout hc = card(col, getString(R.string.honest_title));
         hc.addView(text(getString(R.string.honest_text), 13, DIM, false));
@@ -170,8 +174,14 @@ public class MainActivity extends Activity {
         tlog.setText(Tamper.text(this));
     }
 
+    /** Message about the PIN: under the PIN box and as a short pop-up, so it is seen wherever the screen is scrolled to. 0 = clear. */
+    private void pinSay(int id) {
+        pinMsg.setText(id == 0 ? "" : getString(id)); pinMsg.setVisibility(id == 0 ? View.GONE : View.VISIBLE);
+        if (id != 0) Toast.makeText(this, id, Toast.LENGTH_LONG).show();
+    }
+
     private void toggle() {
-        msg.setTextColor(RED); msg.setText("");
+        msg.setTextColor(RED); msg.setText(""); pinSay(0);
         if (!termsOk()) { askTerms(this::toggle); return; }
         if (!BlockVpnService.running) {
             if (!vpnOk()) { askVpn(this::toggle); return; }
@@ -180,26 +190,26 @@ public class MainActivity extends Activity {
             return;
         }
         final String p = pin.getText().toString().trim();
-        if (Pin.isSet(this) && p.isEmpty()) { msg.setText(R.string.ask_pin); return; }
+        if (Pin.isSet(this) && p.isEmpty()) { pinSay(R.string.ask_pin); return; }
         new Thread(() -> {
             int r = Pin.check(this, p);
             runOnUiThread(() -> {
                 if (r == 1) { Tamper.record(this, "off"); startService(new Intent(this, BlockVpnService.class).setAction(BlockVpnService.ACTION_STOP)); pin.setText(""); }
-                else msg.setText(r < 0 ? R.string.locked : R.string.bad_pin);
+                else { pin.setText(""); pinSay(r < 0 ? R.string.locked : R.string.bad_pin); }
             });
         }).start();
     }
 
     private void pinAction() {
-        msg.setText("");
+        pinSay(0);
         final String p = pin.getText().toString().trim();
         new Thread(() -> {
             boolean isSet = Pin.isSet(this);
             int r = isSet ? Pin.check(this, p) : (Pin.set(this, p) ? 1 : 2);
             if (isSet && r == 1) Pin.clear(this);
             runOnUiThread(() -> {
-                if (r == 1) { pin.setText(""); msg.setText(""); refresh(); }
-                else msg.setText(r == 2 ? R.string.pin_format : r < 0 ? R.string.locked : (p.isEmpty() ? R.string.ask_pin : R.string.bad_pin));
+                if (r == 1) { pin.setText(""); refresh(); }
+                else pinSay(r == 2 ? R.string.pin_format : r < 0 ? R.string.locked : (p.isEmpty() ? R.string.ask_pin : R.string.bad_pin));
             });
         }).start();
     }
@@ -218,14 +228,14 @@ public class MainActivity extends Activity {
     private static final int REQ_WIFI = 7;
     private boolean scanDone;
     private void sensorCheck() {
-        String perm = Build.VERSION.SDK_INT >= 33 ? "android.permission.NEARBY_WIFI_DEVICES" : "android.permission.ACCESS_FINE_LOCATION";
+        String perm = "android.permission.ACCESS_FINE_LOCATION";
         if (checkSelfPermission(perm) != PackageManager.PERMISSION_GRANTED) { requestPermissions(new String[]{perm}, REQ_WIFI); return; }
         final WifiManager wm = (WifiManager) getApplicationContext().getSystemService(Context.WIFI_SERVICE);
         if (wm == null || !wm.isWifiEnabled()) { showSensor(getString(R.string.sensor_wifi_off)); return; }
         msg.setTextColor(DIM); msg.setText(R.string.sensor_scanning); scanDone = false;
         final BroadcastReceiver rc = new BroadcastReceiver() { @Override public void onReceive(Context c, Intent i) { finishScan(wm, this); } };
         IntentFilter f = new IntentFilter(WifiManager.SCAN_RESULTS_AVAILABLE_ACTION);
-        if (Build.VERSION.SDK_INT >= 33) registerReceiver(rc, f, Context.RECEIVER_NOT_EXPORTED); else registerReceiver(rc, f);
+        registerReceiver(rc, f);
         try { wm.startScan(); } catch (Exception ignored) { }   // may be throttled by Android: then the last results are used
         h.postDelayed(() -> finishScan(wm, rc), 6000);
     }
@@ -258,12 +268,12 @@ public class MainActivity extends Activity {
             if (on) { Stats.prefs(this).edit().putBoolean(key, true).apply(); Tamper.record(this, "famon"); return; }
             if (!Pin.isSet(this)) { Stats.prefs(this).edit().putBoolean(key, false).apply(); Tamper.record(this, "famoff"); return; }
             final String p = pin.getText().toString().trim();
-            if (p.isEmpty()) { msg.setTextColor(RED); msg.setText(R.string.ask_pin); v.setChecked(true); return; }
+            if (p.isEmpty()) { pinSay(R.string.ask_pin); v.setChecked(true); return; }
             new Thread(() -> {
                 int r = Pin.check(this, p);
                 runOnUiThread(() -> {
-                    if (r == 1) { Stats.prefs(this).edit().putBoolean(key, false).apply(); Tamper.record(this, "famoff"); pin.setText(""); msg.setText(""); }
-                    else { msg.setTextColor(RED); msg.setText(r < 0 ? R.string.locked : R.string.bad_pin); v.setChecked(true); }
+                    if (r == 1) { Stats.prefs(this).edit().putBoolean(key, false).apply(); Tamper.record(this, "famoff"); pin.setText(""); pinSay(0); }
+                    else { pinSay(r < 0 ? R.string.locked : R.string.bad_pin); v.setChecked(true); }
                 });
             }).start();
         });

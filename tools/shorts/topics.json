@@ -1665,7 +1665,7 @@
   "description": "Betrug oder nicht? Runde 2. Rate vor der Antwort. Krypto-Sicherheit in 30 Sekunden.",
   "tags": "krypto betrug,betrug oder nicht,krypto sicherheit,paket sms,fernzugriff,quiz,shorts,geopolcoins",
   "video": "quiz-betrug-oder-nicht-2.mp4",
-  "slot": "2026-12-28"
+  "posted": "2026-12-28"
  },
  {
   "id": "hacked-steps-fr",
@@ -1702,7 +1702,7 @@
   "description": "Rester calme, créer un nouveau portefeuille, déplacer le reste, garder les preuves, porter plainte : 5 réflexes si ton portefeuille crypto est piraté.",
   "tags": "portefeuille piraté,arnaque crypto,sécurité crypto,wallet,porter plainte,shorts,geopolcoins",
   "video": "hacked-steps-fr.mp4",
-  "slot": "2026-12-29"
+  "posted": "2026-12-29"
  },
  {
   "id": "quiz-scam-of-niet-3",
@@ -2023,5 +2023,125 @@
   "tags": "phishing,nepmail,crypto scam,crypto veiligheid,seed phrase,oplichting,shorts,geopolcoins",
   "video": "phishing-mail-nl.mp4",
   "slot": "2027-01-06"
+ },
+ {
+  "id": "quiz-golpe-ou-nao-2",
+  "lang": "pt",
+  "kind": "quiz",
+  "hook": [
+   "GOLPE OU NAO?",
+   "RODADA 2"
+  ],
+  "hook_line": "Golpe ou não? Rodada dois. Adivinhe antes da minha resposta!",
+  "items": [
+   [
+    "Mensagem no WhatsApp: seu pacote está retido. Pague a taxa em cripto por este link.",
+    "Golpe! Correios não cobram taxa em cripto por link.",
+    "scam"
+   ],
+   [
+    "Você anota sua seed phrase no papel e guarda em casa, longe da internet.",
+    "Seguro! Papel offline é muito mais difícil de roubar.",
+    "safe"
+   ],
+   [
+    "Um site novo promete dobrar seu Bitcoin em uma hora.",
+    "Golpe! Ninguém dobra seu dinheiro. Feche a página.",
+    "scam"
+   ],
+   [
+    "Você confere o endereço antes de enviar e faz um envio teste pequeno.",
+    "Seguro! Um teste pequeno evita erros caros.",
+    "safe"
+   ],
+   [
+    "Um amigo pede cripto com urgência, mas só por mensagem e de um número novo.",
+    "Golpe! Ligue para o número antigo do seu amigo antes.",
+    "scam"
+   ]
+  ],
+  "end_line": "Quantas você acertou? Conta aqui embaixo!",
+  "title": "Golpe ou não? Rodada 2: teste-se #Shorts",
+  "description": "Golpe ou não? Rodada 2. Adivinhe antes da resposta. Segurança cripto em 30 segundos.",
+  "tags": "golpe cripto,golpe ou não,segurança cripto,seed phrase,quiz,whatsapp,shorts,geopolcoins",
+  "video": "quiz-golpe-ou-nao-2.mp4"
+ },
+ {
+  "id": "fake-giveaway-es",
+  "lang": "es",
+  "hook": [
+   "SORTEO FALSO",
+   "5 SEÑALES"
+  ],
+  "hook_line": "Cinco señales de un sorteo cripto falso.",
+  "items": [
+   [
+    "ENVÍA PRIMERO",
+    "¿Mandas cripto para recibir el doble? Siempre es estafa."
+   ],
+   [
+    "CUENTA COPIADA",
+    "Mira bien el nombre: una letra cambiada lo dice todo."
+   ],
+   [
+    "CUENTA ATRÁS",
+    "¿Solo diez minutos? Las prisas son una trampa."
+   ],
+   [
+    "CONECTA TU WALLET",
+    "Una web de premios que pide tu wallet puede vaciarla."
+   ],
+   [
+    "COMENTARIOS FALSOS",
+    "Muchos 'gracias, recibí' suelen ser bots."
+   ]
+  ],
+  "end_line": "¿Dudas? No envíes nada y compruébalo tú mismo.",
+  "title": "Sorteo cripto falso: 5 señales para detectarlo #Shorts",
+  "description": "Te piden enviar primero, la cuenta es una copia, meten prisa, piden conectar tu wallet y los comentarios son bots. Así reconoces un sorteo cripto falso.",
+  "tags": "estafa cripto,sorteo falso,giveaway,seguridad cripto,wallet drainer,shorts,geopolcoins",
+  "video": "fake-giveaway-es.mp4"
+ },
+ {
+  "id": "quiz-betrug-oder-nicht-3",
+  "lang": "de",
+  "kind": "quiz",
+  "hook": [
+   "BETRUG ODER NICHT?",
+   "RUNDE 3"
+  ],
+  "hook_line": "Betrug oder nicht? Runde drei. Rate, bevor ich es sage!",
+  "items": [
+   [
+    "Ein QR-Code auf einem Flyer: Scannen und gratis Token sichern!",
+    "Betrug! Unbekannte QR-Codes führen oft zu Fake-Seiten.",
+    "scam"
+   ],
+   [
+    "Du nutzt für dein Krypto-Konto ein langes, eigenes Passwort.",
+    "Sicher! Ein eigenes Passwort pro Konto schützt dich.",
+    "safe"
+   ],
+   [
+    "Ein Bot im Chat bietet an, dein Wallet zu reparieren. Gib nur deine Seed Phrase ein.",
+    "Betrug! Niemand braucht deine Seed Phrase zum Reparieren.",
+    "scam"
+   ],
+   [
+    "Du prüfst die Web-Adresse genau, bevor du dich einloggst.",
+    "Sicher! So erkennst du gefälschte Seiten.",
+    "safe"
+   ],
+   [
+    "Eine App verspricht feste Gewinne jeden Tag mit einem Trading-Bot.",
+    "Betrug! Feste Gewinne gibt es nicht.",
+    "scam"
+   ]
+  ],
+  "end_line": "Wie viele hattest du richtig? Schreib es unten!",
+  "title": "Betrug oder nicht? Runde 3: Teste dich #Shorts",
+  "description": "Betrug oder nicht? Runde 3. Rate vor der Antwort. Krypto-Sicherheit in 30 Sekunden.",
+  "tags": "krypto betrug,betrug oder nicht,krypto sicherheit,seed phrase,quiz,qr code,shorts,geopolcoins",
+  "video": "quiz-betrug-oder-nicht-3.mp4"
  }
 ]

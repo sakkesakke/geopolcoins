@@ -10,5 +10,17 @@
   "crash": 25,
   "top": "Bot-like volume",
   "top_pct": 25
+ },
+ {
+  "month": "2026-12",
+  "pools": 322,
+  "any": 12,
+  "thin": 12,
+  "nosell": 0,
+  "vol": 30,
+  "pump": 12,
+  "crash": 19,
+  "top": "Bot-like volume",
+  "top_pct": 30
  }
 ]
